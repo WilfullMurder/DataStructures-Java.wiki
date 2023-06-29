@@ -2,4 +2,6 @@
 
 ## Content links
 
+[Arrays]
+
 [Hash Tables](https://github.com/WilfullMurder/DataStructures-Java/wiki/HashTables)
