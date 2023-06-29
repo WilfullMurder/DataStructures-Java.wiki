@@ -20,7 +20,7 @@ To ensure that lists don't get too long, we maintain the invariant n≤t.length 
 
 ## Multiplicative Hashing
 <p align = "left">
-Multiplicative hashing is an effivient method of generating hash values based on modular arithmetic and integer division.
+Multiplicative hashing is an efficient method of generating hash values based on modular arithmetic and integer division.
 It uses the div operator, which calculates the integral part of the quotient, while discarding the remainder.
 </p>
 <p align = "center">
@@ -37,4 +37,15 @@ Here, z is a randomly chosen odd integer in {1,...,2<sup>w</sup>-1}. This hash f
 </p>
 <p align = "center">
 <img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/308eef3f-ed0b-4e36-bb16-12177cb275a6" alt="The operation of the multiplicative hash function with w = 32 and d = 8">
+</p>
+
+<p align="left">
+The following lemma (CHT.1) shows that multiplicative hashing does a good job of avoiding collisions:
+</p>
+<p align="center">
+_Let x, y be any two values in {0,...,2<sup>w</sup>-1} with x≠y. Then Pr{hash(x)=hash(y)}≤2.2<sup>d</sup>_
+</p>
+
+<p align="left">
+
 </p>
