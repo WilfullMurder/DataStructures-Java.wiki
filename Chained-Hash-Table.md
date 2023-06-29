@@ -172,8 +172,8 @@ We can now finish the proof: If r>w-d, then the d higher-order bits of z(x-y) mo
 <p align="left">
 The following theorem summarizes the performance of a ChainedHashTable data structure:
 </p>
-### Theorem CHTT.1
-<p align="left>
+<h3>Theorem CHTT.1:</h3>
+<p align="left">
 A ChainedHashTable implements the USet interface. Ignoring the cost of calls to grow(), a ChainedHashTable supports the operations add(x), remove(x), and find(x) in O(1) expected time per operation.
 
 Furthermore, beginning with an empty ChainedHashTable, any sequence of m add(x) and remove(x) operations results in a total of O(m) time spent during all calls to grow().
