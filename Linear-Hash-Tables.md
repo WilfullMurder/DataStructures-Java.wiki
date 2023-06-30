@@ -33,5 +33,6 @@ We say that run of length k that starts at i occurs when all the table entries t
 </p>
 <h3>Lemma LHT.1: </h3>
 <p align = "left">
-
+Fix a value i∈{0,...,t.length-1}. Then the probability that a run of length k starts at i is O(c<sup>k</sup>) for some constant 0 < c < 1.
 </p>
+<h3>Proof</h3>
