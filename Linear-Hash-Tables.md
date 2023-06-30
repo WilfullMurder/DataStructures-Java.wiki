@@ -10,9 +10,9 @@ The main idea behind a Linear Hash Table is that we would, ideally, like to stor
 <p align = "left">
 There are three types of entries stored in t:
 <ol>
-<li>1. data values: actual values in the USet that we are representing.</li>
-<li>2. null values: at array locations where no data has ever been stored.</li>
-<li>3. del values: at array locations where data was once stored but has since been deleted.</li>
+<li> data values: actual values in the USet that we are representing.</li>
+<li> null values: at array locations where no data has ever been stored.</li>
+<li> del values: at array locations where data was once stored but has since been deleted.</li>
 </ol>
 
 In addition to the counter, n, that keeps track of the number of elements in the Linear Hash Table, a counter, q, keeps track of the number of elements of types 1 & 3. That is, q ≡ n + del. To make this work efficiently, we need t to be considerably larger than q, so that there are lots of null values in t. The operations on a Linear Hash Table therefore maintain the invariant length t.length ≥ 2q.
