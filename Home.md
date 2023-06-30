@@ -2,7 +2,7 @@
 
 ## Content links
 
-[Array-Based-Lists](https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists)
+[Array-Based Lists](https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists)
 
 [Hash Tables](https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables)
 
