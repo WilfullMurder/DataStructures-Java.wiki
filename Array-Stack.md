@@ -1,6 +1,6 @@
 <h1>Array Stack</h1>
 <p align="left">
-An ArrayStack imlements the list interface using an array a, called the backing array. The list element with index i is stored in a[i]. At most times, a is larger than necessary, so an integer n is used to keep track of the number of elements actually stored in a. In this way, are stored in a[0],...,a[n-1] and, at all times, a.length ≥ n.  
+An ArrayStack implements the list interface using an array a, called the backing array. The list element with index i is stored in a[i]. At most times, a is larger than necessary, so an integer n is used to keep track of the number of elements actually stored in a. In this way, are stored in a[0],...,a[n-1] and, at all times, a.length ≥ n.  
 </p>
 <h2>The basics</h2>
 <h3>Getting & Setting</h3>
