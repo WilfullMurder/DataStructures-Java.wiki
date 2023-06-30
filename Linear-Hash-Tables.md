@@ -131,7 +131,7 @@ Furthermore, beginning with an empty Linear Hash Table, any sequence of m add(x)
 <p align="left">
 While analyzing the Linear Hash Table structure, we made a very strong assumption: That for any set of elements, {x<sub>1</sub>,...,x<sub>n</sub>}, the hash values hash(x<sub>1</sub>),...,hash(x<sub>n</sub>) are independantly and uniformily distributed over the set {0,...,t.length-1}. One way to achieve this is to store a giant array, tab, of length 2<sup>w</sup>, where each entry is a random w-bit integer, independent of all the other entries. In this way, we could implement hash(x) by extracting a d-bit integer from tab[x.hashCode()]:
 </p>
-<p align="center">
+<p align="left">
 <code> int idealHash(T x) {
 return tab[x.hashCode() >>> w-d];}
 </code>
