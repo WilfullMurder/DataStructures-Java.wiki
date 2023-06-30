@@ -22,7 +22,7 @@ The third point is important. The running times cited in the above table do not 
 <p align="left">
 <ul>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Stack">ArrayStack</a></li>
-<li><a href="">FastArrayStack</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Fast-Array-Stack">FastArrayStack</a></li>
 <li><a href="">ArrayQueue</a></li>
 <li><a href="">ArrayDeque</a></li>
 <li><a href="">DualArrayDeque</a></li>
