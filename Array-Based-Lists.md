@@ -26,6 +26,6 @@ The third point is important. The running times cited in the above table do not 
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Queue">ArrayQueue</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Deque">ArrayDeque</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Dual-Array-Deque">DualArrayDeque</a></li>
-<li><a href="">RootishArrayStack</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Rootish-Array-Stack">RootishArrayStack</a></li>
 </ul>
 </p>
