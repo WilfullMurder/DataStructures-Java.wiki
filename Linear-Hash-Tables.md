@@ -17,13 +17,21 @@ There are three types of entries stored in t:
 
 In addition to the counter, n, that keeps track of the number of elements in the Linear Hash Table, a counter, q, keeps track of the number of elements of types 1 & 3. That is, q ≡ n + del. To make this work efficiently, we need t to be considerably larger than q, so that there are lots of null values in t. The operations on a Linear Hash Table therefore maintain the invariant length t.length ≥ 2q.
 </p>
-<h3> To summarize</h3>
+
 <p align = "left">
-A Linear Hash Table contains an array, t, that stores data elements, and integers n and q that keep track of the number of data elements and non-null values of t, respectively. Because many hash functions only work for table sizes that are a power of 2, we also keep an integer d and maintain the invariant that t.length = 2<sup>d</sup>
+To summarize, a Linear Hash Table contains an array, t, that stores data elements, and integers n and q that keep track of the number of data elements and non-null values of t, respectively. Because many hash functions only work for table sizes that are a power of 2, we also keep an integer d and maintain the invariant that t.length = 2<sup>d</sup>
 </p>
-
-
-
+<h3>Analysis of Linear Probing</h3>
+<p align = "left">
+Notice that each operation, add(x), remove(x), or find(x), finishes as soon as (or before) it discovers the first null entry in t. The intuition behind the analysis of linear probing is that, since at least half of the elements in t are equal to null, an operation should not take long to complete because it will very quickly come across a null entry. We should not rely too heavily on this intuition, though, because it would lead us to (the incorrect) conclusion that the expected number of locations in t examined by an operation is at most 2.
+</p>
+<p align = "left">
+To make it possible to analyse linear probing we can make the not unrealistic assumption that all hash values are independently and uniformly distributed in {0,...,t.length-1}. Later we will describe a method, called tabulation hashing, that produces a hash function that is "good enough" for linear probing. We will also assume that all indices into the positions of t are taken modulo t.length, so that t[i] is really shorthand for t[i mod t.length].
+</p>
+<p align = "left">
+We say that run of length k that starts at i occurs when all the table entries t[i],t[i+1],...,t[i+k-1] are non-null and t[i-1]=t[i+k]=null. The number of non-null elements of t is exactly q and the add(x) method ensures that, at all times, q ≤ t.length/2. There are q elements x<sub>1</sub>,...,x<sub>q</sub> that have been inserted into t since the last resize() operation. By our assumption, each of these has a hash value, hash(x<sub>𝑗</sub>), that is uniform and independent of the rest. With this setup, we can prove the main lemma required to analyze linear probing.
+</p>
+<h3>Lemma LHT.1: </h3>
 <p align = "left">
 
 </p>
