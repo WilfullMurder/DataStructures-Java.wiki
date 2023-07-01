@@ -80,7 +80,7 @@ The following theorem summarizes the performance of the ArrayQueue data structur
 </p>
 <h3>Theorem AQ.1:</h3>
 <p align="left">
-An ArrayQueue implements the (FIFO) Queue interface. Ignoring the cost of calls to resize(), an ArrayQueue supports operations add(x) and remove() in O(1) time per operation. Furthermore, beginning with an empty ArrayQueue, any sequence of m add(x) and remove() operations results in a total of O(m) time spent during all calls to resize()
+An ArrayQueue implements the (FIFO) Queue interface. Ignoring the cost of calls to resize(), an ArrayQueue supports operations add(x) and remove() in O(1) time per operation. Furthermore, beginning with an empty ArrayQueue, any sequence of m add(x) and remove() operations results in a total of O(m) time spent during all calls to resize().
 </p>
 <p align="left">
 </p>
