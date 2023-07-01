@@ -30,7 +30,7 @@ The following theorem summarizes the performance of the ArrayDeque structure.
 </p>
 <h3>Theorem AD.1:</h3>
 <p align="left">
-An ArrayDeque implements the <a href="https://docs.oracle.com/javase/8/docs/api/java/util/List.html">List</a> interface. Ignoring the cost of calls to resiz(), an ArrayDeque supports the operations
+An ArrayDeque implements the <a href="https://docs.oracle.com/javase/8/docs/api/java/util/List.html">List</a> interface. Ignoring the cost of calls to resize(), an ArrayDeque supports the operations
 <ul>
 <li>get(i) and set(i,x) in O(1) time per operation</li>
 <li>add(i,x) and remove(i) in O(1+min{i,n-1}) time per operation.</li>
