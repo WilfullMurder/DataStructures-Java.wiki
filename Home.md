@@ -1,6 +1,7 @@
 # Welcome to the DataStructures-Java wiki!
 
 ## Content links
+[Computational Model]()
 
 [Array-Based Lists](https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists)
 
