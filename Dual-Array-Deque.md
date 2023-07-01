@@ -64,7 +64,85 @@ The remove(i) operation and its analysis resemble the add(i,x) operation and ana
 </p>
 <h3>Balancing:</h3>
 <p align="left">
+Finally, we analyse the balance() operation by add(i,x) and remove(i). This operation ensures that front or back don't become too big (or too small). It ensures that, unless there are fewer than two elements, both front and back contain at least n/4 elements. If this is not the case, then it moves elements between them so that front and back contain at exactly ⌊n/2⌋ elements and ⌈n/2⌉ respectively. 
 </p>
+<p align="left">
+Really, there is little to analyse. If the balance() operation does rebalancing, then it moves O(n) elements and this takes O(n) time. This is bad, since balance() is called with each call to add(i,x) and remove(i). However, the following <a href="https://en.wikipedia.org/wiki/Lemma_(mathematics)">lemma</a> shows that, on average, balance() only spends a constant amount of time per operation.
+</p>
+<h4>Lemma DAD.1</h4>
+<p align="left">
+If an empty DualArrayDeque is created and any sequence of m ≥ 1 calls to add(i,x) and remove(i) are performed, then the total time spent during all calls to balance() is O(m).
+</p>
+<h3> Proof:</h3>
+<p align="left">
+If balance() is forced to shift elements, then the number of add(i,x) and remove(i) operations since the last time any elements were shifted by balance() is at least n/2-1. As in the proof of Lemma AS.1, this is sufficient to prove that the total time spent by balance() is O(m).
+</p>
+<p align="left">
+The analysis method used is known as the <a href="https://en.wikipedia.org/wiki/Potential_method">potential method</a>. Define the potential, ⍬, of the DualArrayDeque as the difference in size between front and back:
+</p>
+<p align="center">
+⍬ = |front.size() - back.size()|.
+</p>
+<p align="left">
+Interestingly, is that a call to add(i,x) or remove(i) that does not do any balancing can increase the potential by at most 1. 
+</p>
+<p align="left">
+Observe that, immeadiately after a call to balance() that shifts elements, the potential, ⍬<sub>0</sub>, is at most 1, since
+</p>
+<p align="center">
+⍬<sub>0</sub> = |⌊n/2⌋-⌈n/2⌉| ≤ 1.
+</p>
+<p align="left">
+Consider the situation immediately before a call to balance() that shifts elements and suppose, without loss of generality, that balance() is shifting elements because 3*front.size()<back.size(). Notice that, in this case,
+</p>
+<p align="center">
+n = front.size()+back.size()
+</p>
+<p align="center">
+< back.size()/3+back.size()
+</p>
+<p align="center">
+= (3/4)*back.size()
+</p>
+<p align="left">
+Furthermore, the potential at this point in time is
+</p>
+<p align="center">
+⍬<sub>1</sub> = back.size()-front.size()
+</p>
+<p align="center">
+> back.size()-back.size()/3
+</p>
+<p align="center">
+= (2/3)*back.size()
+</p>
+<p align="center">
+> (2/3)*((3/4)*n)
+</p>
+<p align="center">
+= n/2
+</p>
+<p align="left">
+Therefore, the number of calls to add(i,x) or remove(i) since the last time balance() shifted elements is at least ⍬<sub>1</sub>-⍬<sub>0</sub>>n/2-1, completing the proof.
+</p>
+<h2>Summary:</h2>
+<p align="left">
+The following theorem summarizes the properties of a DualArrayDeque:
+</p>
+<h3>Theorem DAD.1</h3>
+<p align="left">
+A DualArrayDeque implements the <a href="https://docs.oracle.com/javase/8/docs/api/java/util/List.html">List interface</a>. Ignoring the cost of calls to resize() and balance(), a DualArrayDeque supports the operations
+<ul>
+<li>get(i) and set(i,x) in O(1) time per operation</li>
+<li>add(i,x) and remove(i) in O(1+min{i,n-1}) time per operation.</li>
+</ul>
+Furthermore, beginning with an empty DualArrayDeque, any sequence of m add(i,x) and remove(i) operations results in a total of O(m) time spent during all calls to resize() and balance().
+</p>
+
+
+
+
+
 
 <p align="left">
 </p>
