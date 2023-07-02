@@ -91,25 +91,52 @@ Once again, ignoring the cost of the shrink() operation, the cost of a remove(i)
 </p>
 <h3>Analysis of Growing & Shrinking:</h3>
 <p align="left">
-
+Unlike an <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Stack">ArrayStack</a>.resize() operation, grow() and shrink() do not copy any data. They only allocate or free an array of size r. In some environments, this takes only constant time, while in others, it may require time proportional to r.
+</p>
+<p align="left">
+We can see that, immediately after a call to grow() or shrink(), the situation is clear. The final block is completely empty, and all other blocks are completely full. Another call to grow() or shrink() will not happen until at least r-1 elements have been added or removed. Therefore, even if grow() or shrink() take O(r) time, this cost can be amortized over at least r-1 add(i,x) or remove(i) operations, so that the <a href="https://en.wikipedia.org/wiki/Amortized_analysis">amortized</a> cost of grow() or shrink() is O(1) per operation.
 </p>
 <h3>Space usage:</h3>
 <p align="left">
-
+Next, we analyse the amount of extra space used by a RootishArrayStack. In particular, we want to count any space used that is not an array element currently used to hold a list element (wasted space). 
 </p>
-
+<p align="left">
+The remove operation ensures that a RootishArrayStack never has more than two blocks that are not completely full. The number of blocks, r, used that store n elements therefore statisfies
+</p>
+<p align="center">
+(r-2)(r-1)≤n.
+</p>
+<p align="left">
+Again, using the <a href="https://en.wikipedia.org/wiki/Quadratic_equation">quadratic equation</a> on this gives
+</p>
+<p align="center">
+r ≤ (3+ √(1+4n))/2 = O(√n).
+</p>
+<p align="left">
+The last two blocks have sizes r and r-1, so the space wasted by those two blocks is at most 2r-1 = O(√n). If we store the blocks in an <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Stack">ArrayStack</a> (for example), then the amount of space wasted by the <a href="https://docs.oracle.com/javase/8/docs/api/java/util/List.html">List</a> that stores those r blocks is also O(r)=O(√n). The other space needed for storing n and other accounting information is O(1). Therefore, the total amount of wasted space in a RootishArrayStack is O(√n).
+</p>
+<p align="left">
+Next we argue that this space usage is optimal for any data structure that starts out empty and can support the addition of one item at a time. More precisely, we can show that, at some point during the addition of n items, the data structure is wasting an amount of space at least √n (though possibly only for a moment).
+</p>
+<p align="left">
+Suppose we start with an empty data structure and we add n items one at a time. At the end of the process, all n items are stored in the structure and distributed among a collection of r memory blocks. If r ≥ √n, then the data structure must be using r pointers (or references) to keep track of these r blocks and these pointers are wasted space. On the other hand, if r < √n then, by the <a href="https://en.wikipedia.org/wiki/Pigeonhole_principle">Pigeonhole principle</a>, some block must have a size of at least n/r > √n. If we consider the moment that this block was first allocated we see that, immediately after it was allocated, this block was empty, and therefore wasting √n space. So, at some point in time during the insertion of n elements, the data structure was wasting √n space.
+</p>
 <h2>Summary:</h2>
 <p align="left">
-
+The following theorem summarizes our discussion of the RootishArrayStack data structure:
 </p>
 <h3>Theorem RST.1:</h3>
 <p align="left">
+A RootishArrayStack implements the List interface. Ignoring the cost of calls to grow() shrink(), a RootishArrayStack supports the operations 
 <ul>
-<li></li>
-<li></li>
+<li>get(i) and set(i,x) in O(1) time per operation</li>
+<li>add(i,x) and remove(i) in O(1+n-i) time per operation.</li>
 </ul>
+Furthermore, beginning with an empty RootishArrayStack, any sequence of m add(i,x) and remove(i) operations results in a total of O(m) time spent during all calls to grow() and shrink(). 
 </p>
-
+<p align="left">
+The space (measured in <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">words</a> used by a RootishArrayStack that stores n elements is n+O(√n).
+</p>
 
 
 
