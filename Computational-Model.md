@@ -12,7 +12,7 @@ Any cell can be read or written in constant time. A computer's memory is managed
 The word-size, w is a very important parameter of this model. The only assumption to be made about w is the lower-bound w ≥ logn, where n is the number of elements stored in any of our data structures. This is a fairly modest assumption, since otherwise a word is not even big enough to count the number of elements stored in the data structure. 
 </p>
 <p align="left">
-Space is measured in words, so that when we talk about the amount of space used by a data structure, we are referring to the number of words of memory used by the structure. All of our data structures store values of a generic typeT, and we assume an element of type R occupies one word of memory. (In reality, we are storing references to objects of type T, and these references occupy only one word of memory.)
+Space is measured in words, so that when we talk about the amount of space used by a data structure, we are referring to the number of words of memory used by the structure. All of our data structures store values of a generic type T, and we assume an element of type R occupies one word of memory. (In reality, we are storing references to objects of type T, and these references occupy only one word of memory.)
 </p>
 <p align="left">
 The logic behind the choice in computational model is that the w-bit word-RAM model is a fairly close match for the (32-bit) <a href="https://en.wikipedia.org/wiki/Java_virtual_machine">Java Virtual Machine</a> (JVM) when w = 32. The data strucures studied do not implement any special tricks that are not implementable on the JVM.
