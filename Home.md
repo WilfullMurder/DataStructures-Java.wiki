@@ -25,7 +25,7 @@ There's some pretty heavy stuff being covered in this wiki so to make things a b
 Then feel free to skip these sections and run right along to the analysis (analyisis?, analysises?) of the data structures.
 </p>
 <h2>Introductory links:</h2>
-<a href="">Why we need efficiency</a>
+<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Why-we-need-efficiency">Why we need efficiency</a>
 <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">Computational Model</a>
 
 <h2>Analysis links:</h2>
