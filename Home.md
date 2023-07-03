@@ -25,17 +25,26 @@ There's some pretty heavy stuff being covered in this wiki so to make things a b
 Then feel free to skip these sections and run right along to the analysis (analyisis?, analysises?) of the data structures.
 </p>
 <h2>Introductory links:</h2>
-<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Why-we-need-efficiency">Why we need efficiency</a>
-<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">Computational Model</a>
+<ul>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Why-we-need-efficiency">Why we need efficiency</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">Computational Model</a></li>
+<li></li>
+</ul>
+
+
 
 <h2>Analysis links:</h2>
-<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists">Array-Based Lists</a>
-<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Linked-Lists">Linked Lists</a>
-<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a>
+<ul>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists">Array-Based Lists</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Linked-Lists">Linked Lists</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a></li>
+</ul>
 
 
 
 
 
 
+
+<li></li>
 <a href=""></a>
