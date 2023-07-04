@@ -67,17 +67,45 @@ Note that these operations are sufficient to implement the Deque interface:
 </p>
 <p align="center">
 <img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/d88c14dd-eea6-40e0-a12e-147f5ab35f6a" alt="">
-<p align="center">Fig.4: A List represents a sequence indexed by 0,1,2,...,n-1.</p>
+<p align="center">Fig.4: A List represents a sequence indexed by 0,1,2,...,n-1.
 <p align="center">In this list a call to get(2) would return the value c.</p>
 </p>
-
-
-
-
-<h2></h2>
-<p align="left"></p>
+</p>
+<h4>Caveat:</h4>
+<p align="left">
+Despite not discussing the FIFO queue, Deque and Stack interfaces in the analysis sections, the terms Stack and Deque are sometimes used in the names of data structures that implement the List interface. This simply highlights the fact that these data structures can be used to implement the Stack or Deque interface efficiently. An example of this is the <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Deque">ArrayDeque</a> class which implements the List interface in a way that implements all the Deque operations in constant time per operation.
+</p>
+<h2>Unordered Sets</h2>
+<p align="left">
+The <a href="https://github.com/WilfullMurder/DataStructures-Java/blob/main/DataStructures/src/main/java/org/example/USet.java">USet</a> interface is used to represent an unordered set of unique elements, which mimics a mathematical set. I.e. it contains n distinct elements (no element appears more than once), and the elements are in no specific order. A USet supports the following operations:
+<ol>
+<li>size(): return the number, n, of elements in the set </li>
+<li>add(x): add the element x to the set if not already present;</li>
+<p align="left">Add x to the set provided that there is no element y in that set such that x = y. Return true if x was added and false if not.</p>
+<li>remove(x): remove x from the set;</li>
+<p align="left">Find element y in the set such that x=y and remove y. Return y, or null (if y does not exist)</p>
+<li>find(x): find x in the set if it exists</li>
+<p align="left"Find element y in the set such that x=y. Return y, or null (if y does not exist></p>
+</ol>
+</p>
+<p align="left">
+These are very particular definitions that differentiate x (the element to be found or removed), from y, (the element we may find or remove). This is because x and y could be distinct objects that are treated as equal (by overriding the <a href="https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html">Object's</a> equals(y) and hashCode() methods.) This differentiation is useful in that it allows for the creation of key-value dictionaries(obsolete) or <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Map.html">maps</a>.
+</p>
+<p align="left">
+To create a map, we form compound objects, <a href="https://docs.oracle.com/javase/8/javafx/api/javafx/util/Pair.html">Pairs</a>, each of which contain a key and a value. Two pairs are treated as equal if their keys are equal. So, we can recover the value, v, given only the key, k. For example, if we store some pair (k,v) in a USet and then later call the find(x) method using the pair x = (k,null) the result will be y = (k,v). 
+</p>
+<h2>Sorted Sets:</h2>
+<p align="left">
+The <a href="https://github.com/WilfullMurder/DataStructures-Java/blob/main/DataStructures/src/main/java/org/example/SSet.java">SSEt</a> interface represents a sorted set of elements. It stores the elements from some total order, so that any two elements, x and y, can be compared. This is done by using the compare(x,y) method where
+<p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/d8f497c8-9ee0-4e2d-8f7b-f02b71f679b9" alt=""></p>
+An SSet supports the size(), add(x), and remove(x) methods in the same way USet does. The difference is in the find(x) method:
 <ul>
-<li></li>
+<li>find(x): locate x in the sorted set;</li>
+<p align="left">Fnd the smallest element, y, in the set such that y≥x. Return y or null(if no such element exists). </p>
 </ul>
-<a href=""></a>
-<img src="" alt="">
+This versoin of the find(x) operation is sometimes referred to as a successor search (usually in reference to BST). It is fundamentally distinguishable from USet.find(x) in that it returns a meaningful result even if there is no element equal to x in the set.
+</p>
+<h2>Caveat:</h2>
+<p align="left">
+The distinction between the USet and SSet find(x) operations is very important and often missed. The extra functionality provided by an SSet usually comes with a price that includes both a larger running time and a higher implementation complexity. For example, most of the SSet implementations discussed in this wiki all have find(x) operations with running times that are logarithmic in the size of the set. On the other hand, the implementation of a USet as a <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Chained-Hash-Table">ChainedHashTable</a> has a find(x) operation that runs in constant expected time. When choosing which of these structures to use, we should always use a USet unless the extra functionality offered by an SSet is truly needed.
+</p>
