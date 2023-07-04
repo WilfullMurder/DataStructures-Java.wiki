@@ -28,6 +28,7 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <ul>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Why-we-need-efficiency">Why we need efficiency</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Interfaces">Interfaces</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Mathematical-Background">Mathematical Background</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">Computational Model</a></li>
 </ul>
 
