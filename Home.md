@@ -41,7 +41,8 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a></li>
 </ul>
 
-
+<h2>Other Links</h2>
+<a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Resources-&-References">Resources & References</a>
 
 
 
