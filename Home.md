@@ -30,6 +30,7 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Interfaces">Interfaces</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Mathematical-Background">Mathematical Background</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Computational-Model">Computational Model</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Correctness,-Time-Complexity,-and-Space-Complexity">Correctness, Time Complexity, and Space Complexity</a>
 </ul>
 
 
