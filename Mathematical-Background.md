@@ -153,11 +153,3 @@ This is a bit of a roundabout way, but doesn't require that we know any <a href=
 
 
 
-
-<h2></h2>
-<p align="left"></p>
-<ul>
-<li></li>
-</ul>
-<a href=""></a>
-<img src="" alt="">
