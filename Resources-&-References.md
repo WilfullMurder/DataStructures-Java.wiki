@@ -19,6 +19,9 @@ Mathematics for Computer Science.
 <h2>Websites</h2>
 <ul>
 <li>
+<a href="https://brilliant.org/">Brilliant</a>
+</li>
+<li>
 <a href=""></a>
 </li>
 </ul>
