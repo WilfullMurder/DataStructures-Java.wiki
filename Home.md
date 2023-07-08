@@ -40,6 +40,7 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <ul>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Array-Based-Lists">Array-Based Lists</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Linked-Lists">Linked Lists</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists">Skiplists</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a></li>
 </ul>
 
