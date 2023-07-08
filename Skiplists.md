@@ -11,8 +11,8 @@ The efficiency of skiplists depends on their use of randomisation. When a new el
 <ul>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists-%E2%80%90-Basic-Structure">The basic structure</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists-%E2%80%90-an-efficient-Sorted-Set">An efficient Sorted Set</a></li>
-<li><a href="">An efficient Random-Access List</a></li>
-<li><a href="">Analysis</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists-%E2%80%90-an-efficient-Random%E2%80%90Access-List">An efficient Random-Access List</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists-%E2%80%90-an-analysis">Analysis</a></li>
 </ul>
 </p>
 
