@@ -29,7 +29,7 @@ Again, by insepecting the code we should have a clear indication that both opera
 </p>
 <h3>Summary</h3>
 <p align="left">The following theorem summarizes the performance of a SinglyLinkedList</p>
-<h4>Theorem SLL.1:</h4>
+<h4>Theorem Singly-Linked.1:</h4>
 <p align="left">
 A SinglyLinkedList implements the Stack and FIFO Queue interfaces. The push(x), pop(), add(x) and remove() operations run in O(1) time per operation.
 </p>
