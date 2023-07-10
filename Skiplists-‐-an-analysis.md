@@ -38,7 +38,7 @@ So, we have
 <p align="left">The expected number of nodes in a skiplist containing n elements, including all occurences of the sentinel, is 2n+O(logn).</p>
 <h5>Proof:</h5>
 <p align="left">By lemma Skiplists.3, the expected number of nodes, not including the sentinel, is 2n. The number of occurences of the sentinel is equal to the height, h, of the skiplist so, by lemma Skiplists.4 the expected number of occurences of the sentinel is at most logn+2 = O(logn).</p>
-<h3>Lemma Skiplists.6</h3>
+<h4>Lemma Skiplists.6</h4>
 <p align="left">The expected length of a search path in a skiplist is at most 2logn+O(1).</p>
 <h5>Proof:</h5>
 <p align="left">
