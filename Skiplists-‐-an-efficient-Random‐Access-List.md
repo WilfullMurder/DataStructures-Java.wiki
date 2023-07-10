@@ -17,7 +17,9 @@ As the most difficult aspect of the operations get(i) and set(i,x) is locating t
 Adding an element to a SkiplistList at a position, i, is straightforward in itself. In contrast with a SkiplistSSet, we are confident that a new node will genuinely be added, so we can cover the addition simultaneously with the search for the new node's location. Firstly, we pick the height, k, of the newly inserted node, w, and then follow the search path for i. Any time the search path moves down from L<sub>r</sub> with r≤k, we splice w into L<sub>r</sub>. Only taking care to ensure that the lengths of edges are updated correctly (see Fig.2).
 <p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/a9b9f31b-baa2-49d8-a998-4e554e64e7f0" alt="skiplistListAdding"></p>
 It should be noted that, each time the search path travels down at a node, u, in L<sub>r</sub>, the length of the edge u.next[r] increases by one, since we are adding an element below that edge posituin at i. Splicing the node, w, between nodes, u and z, is illustrated in Fig.3. When following the search path we are already keeping track of the position, j, of u in L<sub>0</sub>. So, we know that the length of the edge u to w is i-j. Due to this we can deduce the length of the edge w to z from the length, ℓ, of the edge u to z. Thus, we can splice in w and update the lengths of the edges in constant time.
+<p align="center">
 <img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/364204ee-f490-432c-85ab-b13de2ceb653" alt="skiplistSplicingWithEdge">
+</p>
 </p>
 <p align="left">
 In order to implement the remove(i) operation we follow the search path for the node at position i. Whenever the search path takes a step down from a node, u, at level, r, we decrement the length of the edge leaving u at that level. We simultaneously check if u.next[r] is the element of rank i and, if it is, we splice it out of the list at that level (see  Fig.4).
