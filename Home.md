@@ -42,6 +42,7 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Linked-Lists">Linked Lists</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists">Skiplists</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Binary-Trees">Binary Trees</a></li>
 </ul>
 
 <h2>Other Links</h2>
