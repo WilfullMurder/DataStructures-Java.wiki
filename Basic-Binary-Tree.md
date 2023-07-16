@@ -19,16 +19,10 @@ The recursion is short and simple but can become problematic, because the maximu
 <p align="left">
 Perhaps the most obvious solution then, is to traverse the binary tree without recursion. This can be achieved by implementing an algorithm that depends on where it came from in order to determine the next step (see Fig.4). If we a arrive at a node, u, from u.parent we should then visit u.left. If we arrive at u from u.left we should then visit u.right and, if we arrive at u from u.right then we have finished visiting u's subtree and can return to u.parent. Whether the visit has been successful or not (null values) is indeterminate to the algorithm and dealt with via simple null checks.
 <p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/df5a1c57-4e29-4456-a30f-0b8591f4ee05" alt="binaryTree-Traverse-nonRecursive"></p>
+The same facts that were computed recursively can also be computed non-recursively. As an example, to compute the size of the tree we keep a counter, n, and increment n whenever we visit a node for the first time. In some implementations of binary trees the parent field is not used. In this case, a non-recursive implementation is handled using a list or stack to track the path from the current node to the root.
 </p>
-
-
-
-
-
-
-<h3></h3>
-<p align="left"></p>
-<p align="center"><img src="" alt=""></p>
-<a href=""></a>
-<img src="" alt="">
-<li></li>
+<h3>Breadth-first:</h3>
+<p align="left">
+An alternate method of traversal that does not fit the pattern of the above functions. In a breadth-first traversal, the nodes are visited level-by-level, moving down from the root and visiting each node left to right (see Fig.5). Breadth-first traversal is implemented using a queue, q, that initially contains only the root, r. At each step we extract the next node, u, from q, process u and add u.left and u.right (if they are non-null) to q.
+<p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/336c38e8-c401-476f-a61b-81ef0469f1e6" alt="binaryTree-Traverse-breadthFirst"></p>
+</p>
