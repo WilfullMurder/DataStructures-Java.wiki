@@ -25,5 +25,5 @@ It is common practice to think of the tree as being augmented with external node
 <h3>Subsections:</h3>
 <ul>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Basic-Binary-Tree">Basic Binary Tree</a></li>
-<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Unbalanced-Binary-Tree">Unbalanced Binary Tree</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Unbalanced-Binary-Search-Tree">Unbalanced Binary Search Tree</a></li>
 </ul>
