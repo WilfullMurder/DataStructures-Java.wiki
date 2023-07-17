@@ -9,6 +9,8 @@ A BinarySearchTree is a particular binary tree wherein each node, u, also stores
 The binary search tree property is useful because we can use it to quickly locate a value, x, in a binary search tree. We start the search for x at the root, r. When we examine a node, u, there are three cases:
 <ol>
 <li></li>
+<li></li>
+<li></li>
 </ol>
 </p>
 
