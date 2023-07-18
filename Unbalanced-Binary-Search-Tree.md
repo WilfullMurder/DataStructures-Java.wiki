@@ -19,22 +19,28 @@ Two examples of searches in a binary search tree are illustrated in figure 5. As
 <p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/9c225486-5df5-4fdd-b2ee-ae3e4795d435" alt="binarySearchTree-searchExamples"></p>
 </p>
 <h3>Addition:</h3>
-<p align="left"></p>
-
-
-
-
-
-
-
-
-
-
-
-
-<h3></h3>
-<p align="left"></p>
-<p align="center"><img src="" alt=""></p>
-<a href=""></a>
-<img src="" alt="">
-<li></li>
+<p align="left">
+To add a new value, x, to a BinarySearchTree, we first need to search for x. If x is found, then there is no need to insert it. Otherwise, we store x at a leaf child of the last node, p, encountered during the search for x. Whether the new node is the left or right child of p is dependent on the result of comparing x and p.x (see Fig.6). The most time-consuming of this process is the initial search for x which takes an amount of time proportional to the height of the newly added node, u. In the worst case, this is equal to the height of the tree.
+<p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/b6fc8b09-9272-4984-b637-a5a9924efd51" alt="binarySearchTree-adding"></p>
+</p>
+<h3>Removal</h3>
+<p align="left">
+Deleting a value stored in a node, u, of a BinarySearchTree is a little more difficult. If u is a leaf, then we simply detach u from its parent. If u only has one child, then we can splice u from the tree and have u.parent adopt u's child(see fig.7).
+<p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/7bc5f33b-38cc-4127-aa77-96dc33e74207" alt="binarySearchTree-removing-1"></p>
+When u has two children things become more complicated. Generally the most simple solution is to find a node, w, that has less than two children and such that w.x can replace u.x. In order to maintain the binary search tree property, the value w.x should be close to the value of u.x. As an example, selecting w is straightforward; it is the smallest value in the subtree rooted at u.right and can be removed as it has no left child (see Fig.8).
+<p align="center"><img src="https://github.com/WilfullMurder/DataStructures-Java/assets/81480788/546a049c-8e41-479b-9545-a081eb61229b" alt="binarySearchTree-removing-2"></p>
+</p>
+<h3>Summary:</h3>
+<p align="left">
+The find(x), add(x), and remove(x) operations in a BinarySearchTree each involve following a path from the root of the tree to some node in the tree. Without knowing the shape of the tree it is difficult to predict the length of the path, other than that it is less than n, the number of nodes in the tree. The following theorem summarizes the performance of BinarySearchTree data structure:
+</p>
+<h4>Theorem UBST.1</h4>
+<p align="left">
+BinarySearchTree implements the SSet interface and supports the operations add(x), find(x), and remove(x) in O(n) time per operation.
+</p>
+<p align="left">
+This theorem compares badly with <a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists-%E2%80%90-an-efficient-Sorted-Set#theorem-skipsset1"> Theorem SkipSSet.1</a>, which shows that the SkiplistSSet structure can implement the SSet interface with O(logn) expected time per operation. The main issue with the BinarySearchTree structure is that it can become unbalanced. Instead of looking like the tree in figure 1, it can easily resemble a long chain of n nodes, with all but the last having one child.
+</p>
+<p align="left">
+There are several ways of dealing with ubalanced binary search trees, which lead to data structures with O(logn) time operations. In the <a href=""> next section</a> we see how O(logn) expected time operations can be achieved with randomisation. In the section <a href="">Scapegoat Trees</a> we see how O(logn) amortized time operations can be achieved with partial rebuilding operations. In the section <a href="">Red-Black Trees</a> we see how O(logn) worst-case time operations can be achieved by simulating a non-binary tree where nodes can have up to four children.
+</p>
