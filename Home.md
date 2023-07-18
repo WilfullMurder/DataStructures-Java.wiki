@@ -43,6 +43,9 @@ Then feel free to skip these sections and run right along to the analysis (analy
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Skiplists">Skiplists</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Hash-Tables">Hash Tables</a></li>
 <li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Binary-Trees">Binary Trees</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Random-Binary-Search-Trees">Random Binary Search Trees</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Scapegoat-Trees">Scapegoat Trees</a></li>
+<li><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Red%E2%80%90Black-Trees">Red Black Trees</a></li>
 </ul>
 
 <h2>Other Links</h2>
