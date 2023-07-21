@@ -1,6 +1,6 @@
 <h1>Random Binary Search Trees</h1>
 <h3>Subsections</h3>
-<p align="left"><a href="">Treap: A Randomised Binary Search Tree</a></p>
+<p align="left"><a href="https://github.com/WilfullMurder/DataStructures-Java/wiki/Treap-%E2%80%90-a-randomised-BST">Treap: A Randomised Binary Search Tree</a></p>
 <p align="left">
 In this section we study a binary search tree structure that uses randomisation to achieve O(logn) expected time for all operations.
 </p>
