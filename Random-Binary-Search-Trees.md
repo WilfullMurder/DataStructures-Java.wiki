@@ -67,12 +67,3 @@ The corresponding calculations for a search value x∈(-1,n)\{0,...,n-1} are alm
 <p align="left">
 It should be noted that there is an emphasis on the expectation of Theorem RBST.1 with respect to random permutation being used to generate the random binary search tree. Particularly, it does not depend on a random choice of x; it is true for every value of x.
 </p>
-
-
-
-
-<h3></h3>
-<p align="left"></p>
-<p align="center"><img src="" alt=""></p>
-<a href=""></a>
-<li></li>
